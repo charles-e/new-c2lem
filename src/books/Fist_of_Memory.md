@@ -11,6 +11,8 @@ tags:
   - sci-fi
   - adventure
   - thriller
+  - afro-futurist
+
 img_url: /images/books/Fist_of_Memory.jpg
 permalink: /books/Fist_of_Memory/
 layout: book.njk
@@ -34,7 +36,11 @@ Both of his assassins are trapped in memories of trauma and loss (hence the titl
 
 The premise is that this book is 25-50 years hence and a UFO is coming to Earth.  Earth (the major powers America/Europe) assumes that the object (whose name is "Irunmole") is a comet of some variety actually has a plan to "shoot down or nudge" this type of visiting hazard. 
 
+<span class="spoiler">
+What I did not like about the novel is that it ends with the alien messenger able to project the idea of connectedness and interdependence into the minds of the human race.  Of course Itumelung is there helping since he is already a "receiver" of alien's message.  And as part of the collective merged human/alien consciousness Itumelung is able to pull in (the now deceased) Tope's lingering mental state.  It's all just a little too sweet and kumbaya for me.
+</span>
 
+<!--
 * <span meta="40@2026-11-23T04:26:37.383Z"></span> When I step out of the bathroom, it's just past midnight. The cross draft of air hitting my moist skin is soothing, so I stand there for a moment, relishing it before I mop up the lingering drops with my towel and moisturize. I pull on my standard attire. Blue jeans and a black tank-top with black plimsoles. Myoji-sensei told me that efficient people have a fixed outfit they wear all the time to minimize time spent deciding what to wear each day. I follow that principle.
 
 * <span meta="50@2026-11-24T04:26:37.383Z"></span>
@@ -56,3 +62,4 @@ He spins to face the cylinder. The golden edge of the sun is visible on the hori
 
 * <span meta="99.0@2026-11-26T22:01:46.236Z"></span> this collective consciousness. A living memory?
 Love and hate and wonder and envy and curiosity and fear and anger and disgust and joy and sadness and confusion and anxiety and surprise and everything, everything that is in us is open to her all at once. Our many minds and spirits that were once enclosed within individual connection-matrices are now naked and exposed to each other; the membrane of individuality made porous. A two-way connection. We are simultaneously one and many. She perceives all of us. Each one beautiful and unique. A lemniscate of precious stones. Floating in this sea of us, she feels a stab of remorse for all the lives she snuffed out, all the pain she caused for something as inconsequential as money. And that stab is transmitted through us. Magnified a thousandfold.
+-->
