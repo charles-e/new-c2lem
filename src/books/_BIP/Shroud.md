@@ -12,8 +12,8 @@ tags:
 img_url: /images/books/Shroud.jpg
 permalink: /books/BIP_/Shroud/
 layout: book.njk
-pct_progress: '77.0'
-latest_progress: '2026-11-29T03:42:44.689Z'
+pct_progress: '84.0'
+latest_progress: '2026-11-29T04:12:06.390Z'
 ---
 replace me
 
@@ -44,3 +44,5 @@ replace me
 * <span meta="74.0@2026-11-26T23:41:50.026Z"></span> By then, I seemed to be losing track of what it meant to be me, Juna Ceelander. We have this idea, that there’s a consistent self within us, but that’s not true really. Take enough chemicals, sabotage the pharma safeties, and you learn there’s nothing of that you which isn’t soluble in sufficient drugs. Inside you is a multitude, all the different selves you might ever have been, many of which you kept locked in the oubliette of your mind because they weren’t fit for public consumption. For me that oubliette was flung open now. The person I was had been formed from a melange of all those selves, drawn on at random by the chemical roulette coursing through my veins.
 
 * <span meta="77.0@2026-11-29T03:42:44.689Z"></span> The great illusion of mind is its singularity. The lie that it originates from some inalienable and solitary point. The self. The soul. On Earth, mind arises from the interactions of millions of neurons, deceiving the organism into believing that it thinks.
+
+* <span meta="84.0@2026-11-29T04:12:06.390Z"></span> I connect. That is my obsession. The pace of interconnection increases, and so do I. The more I do, the more I can do. Each cluster of Otherlike that rejoins me brings with it not only local knowledge, but a scatter of novel innovations and techniques. Things that a moment before I had never thought of, but a moment later have always been a part of my life since I invented them. Each connection expands my ability to view the world, with the multiplying of perspective, and the reach of my thoughts as they explore my environment. The sheer, brute power of my mind to analyse what I discover, understand it and put it to use.
