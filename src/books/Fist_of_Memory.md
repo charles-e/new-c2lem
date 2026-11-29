@@ -24,10 +24,9 @@ date_posted: '2026-11-27T22:01:46.236Z'
 
 The setting is earth, 50ish years in the future, that is suffering from climate change and its attendant natural disasters additionally many people can afford to have a brain implanted personal AI chip which can helpfully give you the weather (for example). Additionally, at least for some of this story's characters, shamanistic charms, poisons, magic are real phenomena.
 
-There are two main characters, the first is Itumelung Sefako, an astrophysicist from South Africa who is having dreams, of, we come to understand, the UFO hovering over the earth at Zuma Rock, Nigeria -- he is there along with a woman he does not recognize. We learn that the unrecognized woman is Tope Sawubona, an assassin who works for "Baba" and was trained by him. and owes Baba a debt for taking her in after her single Mother was killed in a tribal massacre. Baba is her father so she takes the jobs he gives out of duty and the fact that her only job has ever been as an assassin 
+There are two main characters, the first is Itumelung Sefako, an astrophysicist from South Africa who is having dreams, of, we come to understand, the UFO hovering over the earth at Zuma Rock, Nigeria -- he is there along with a woman he does not recognize. We learn that the unrecognized woman is Tope Sawubona, an assassin who works for "Baba" and was trained by him. and owes Baba a debt for taking her in after her single Mother was killed in a tribal massacre. Baba is her father so she takes the jobs he gives out of duty and the fact that her only job has ever been as an assassin.  Additionally, there is another assassin in the story, Ahannah who is pursuing Tope in revenge for her participation in the murder of his family.
 
-The major plot complication that drives the plot is a UFO which is approaching Earth. The UFO is a messenger from another star faring race.  The major powers (America/Europe) assume that the object (whose name is "Irunmole") is a comet of some variety and actually has a plan to "shoot down or nudge" this type of interstellar hazard.  
-
+The major plot complication that drives the plot is a UFO which is approaching Earth. The UFO is a messenger from another star faring race.  The major powers (America/Europe) assume that the object (whose name is "Irunmole") is a comet of some variety and actually has a plan to "shoot down or nudge" this type of interstellar hazard.  Nigerian President invites Itumelung to Nigeria to help study the UFO, but at the same time, as a very conservative christian the president plans to completely repent and throw all his corrupt sponsors and his corrupt posse under the bus. 
 
 I enjoyed this book's depictions of assassins (Tope) and going about their business with cold practicality. For example:
 
@@ -35,11 +34,10 @@ I enjoyed this book's depictions of assassins (Tope) and going about their busin
 When I step out of the bathroom, it's just past midnight. The cross draft of air hitting my moist skin is soothing, so I stand there for a moment, relishing it before I mop up the lingering drops with my towel and moisturize. I pull on my standard attire. Blue jeans and a black tank-top with black plimsoles. Myoji-sensei told me that efficient people have a fixed outfit they wear all the time to minimize time spent deciding what to wear each day. I follow that principle.
 </blockquote>
 
-Both of his assassins are trapped in memories of trauma and loss (hence the title).  If assassins can be likeable then the assassins in this book are likeable. The other main character is Itumelung Sefako, an astrophysicist from South Africa who is having dreams, of, we come to understand, the UFO hovering on earth with Sefako right there.   
+Both of his assassins are trapped in memories of trauma and loss (hence the title).  If assassins can be likeable then the assassins in this book are likeable. 
 
-The premise is that this book is 25-50 years hence and a UFO is coming to Earth.  
 <span class="spoiler">
-What I did not like about the novel is that it ends with the alien messenger able to project the idea of connectedness and interdependence into the minds of the human race.  Of course Itumelung is there helping since he is already a "receiver" of alien's message.  And as part of the collective merged human/alien consciousness Itumelung is able to pull in (the now deceased) Tope's lingering mental state.  It's all just a little too sweet and kumbaya for me.
+What I did not like about the novel is that it ends with the alien messenger able to project the idea of connectedness and interdependence into the minds of the human race.  Of course Itumelung is there helping since he is already a "receiver" of alien's message.  And as part of the collective merged human/alien consciousness Itumelung is able to pull in (the now deceased) Tope (or really) her lingering mental state.  It's all just a little too sweet and kumbaya for me.
 </span>
 
 I read this on the basis of loving [Shigidi](/books/Shigidi%20Brass%20Head/) and I was only slightly disappointed by this book not being quite so good. 
