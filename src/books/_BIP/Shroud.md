@@ -12,8 +12,8 @@ tags:
 img_url: /images/books/Shroud.jpg
 permalink: /books/BIP_/Shroud/
 layout: book.njk
-pct_progress: '74.0'
-latest_progress: '2026-11-26T23:41:50.026Z'
+pct_progress: '77.0'
+latest_progress: '2026-11-29T03:42:44.689Z'
 ---
 replace me
 
@@ -42,3 +42,5 @@ replace me
 * <span meta="67.0@2026-11-25T22:47:08.022Z"></span> “Right,” she said. “I’ve done the maths.” I looked at the calculations she’d sent over. It just seemed to reinforce the triumph of design that the Shrouded dirigibles represented. If humans had built them, they had enough lifting power that we’d be using them for bulk freight. “And?” I prompted. “What do you think?” Ste Etienne demanded, as though I was supposed to have been able to read all the intervening steps between the maths and “profit” in her head. “We’re going to steal one.”
 
 * <span meta="74.0@2026-11-26T23:41:50.026Z"></span> By then, I seemed to be losing track of what it meant to be me, Juna Ceelander. We have this idea, that there’s a consistent self within us, but that’s not true really. Take enough chemicals, sabotage the pharma safeties, and you learn there’s nothing of that you which isn’t soluble in sufficient drugs. Inside you is a multitude, all the different selves you might ever have been, many of which you kept locked in the oubliette of your mind because they weren’t fit for public consumption. For me that oubliette was flung open now. The person I was had been formed from a melange of all those selves, drawn on at random by the chemical roulette coursing through my veins.
+
+* <span meta="77.0@2026-11-29T03:42:44.689Z"></span> The great illusion of mind is its singularity. The lie that it originates from some inalienable and solitary point. The self. The soul. On Earth, mind arises from the interactions of millions of neurons, deceiving the organism into believing that it thinks.
