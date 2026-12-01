@@ -26,7 +26,9 @@ Tchaikovsky is an f*n machine.  So G D prolific.
 A venal amoral corporation sends a team to survey a planet called Shroud.  The team members, the grunts, are entirely motivated to succeed because they know that if they aren't needed they will be put back in cryro sleep.  Then a disaster occurs and two women,  wind up on Shroud in an small exploration vehicle just big enough for the two of them.  They, Juna Ceelander the secretary, generalist, nerd wrangler and Emily Ste Etienne, the nerd Engineer, then begin the arduous, seemingly impossible task of finding a way off the planet.  We come to understand that there is interesting going on and something is alive and potentially intelligent.  
 <span class="spoiler">
 The story follows the two corporate peons as they slowly discover that there is an intelligent life form that is not human like at all, it is a distributed intelligence and communicates through chemical and electronic signalling.  Ceelander and St. Etienne are rescued eventually but the corporation thinks the surveying and eventual colonization can simply continue.  But the newly discover alien has learned as much more about the colonizers the the colonizers know about it.  Eventually, out of desperation, Ceelander returns to the surface to *really* communicate with the alien and as a result, it seems we have a new alien human merged consciousness.
+</span>
 
+<span class="spoiler">
 The structure of the novel is elegant, logical, clean and interleaves narrative from Ceelander's point of view, the alien's POV and from a third mysterious POV which we later learn is a changed, post contact, seemingly omniscient, Ceelander's.
 </span>
 
