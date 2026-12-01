@@ -14,9 +14,23 @@ permalink: /books/Shroud/
 layout: book.njk
 pct_progress: '84.0'
 latest_progress: '2026-12-01T05:55:26.606Z'
+date_read: '2026-12-01T05:55:26.606Z'
+date_posted: '2026-12-01T05:55:26.606Z'
 ---
-replace me
 
+<blockquote>
+Let me put this into words you can understand. Life in the open air was hard compared to life in the ocean. For an age, things lived a littoral existence on the edge of land and sea. But it was easier on this world than on yours. Here, the line between land and sea is seldom as sharp as it is in your home. On this world the atmosphere is denser, so there is a steadier gradation from the depths of the sea to the heights of the air. A ladder life could climb.
+</blockquote>
+
+Tchaikovsky is an f*n machine.  So G D prolific.  
+A venal amoral corporation sends a team to survey a planet called Shroud.  The team members, the grunts, are entirely motivated to succeed because they know that if they aren't needed they will be put back in cryro sleep.  Then a disaster occurs and two women,  wind up on Shroud in an small exploration vehicle just big enough for the two of them.  They, Juna Ceelander the secretary, generalist, nerd wrangler and Emily Ste Etienne, the nerd Engineer, then begin the arduous, seemingly impossible task of finding a way off the planet.  We come to understand that there is interesting going on and something is alive and potentially intelligent.  
+<span class="spoiler">
+The story follows the two corporate peons as they slowly discover that there is an intelligent life form that is not human like at all, it is a distributed intelligence and communicates through chemical and electronic signalling.  Ceelander and St. Etienne are rescued eventually but the corporation thinks the surveying and eventual colonization can simply continue.  But the newly discover alien has learned as much more about the colonizers the the colonizers know about it.  Eventually, out of desperation, Ceelander returns to the surface to *really* communicate with the alien and as a result, it seems we have a new alien human merged consciousness.
+
+The structure of the novel is elegant, logical, clean and interleaves narrative from Ceelander's point of view, the alien's POV and from a third mysterious POV which we later learn is a changed, post contact, seemingly omniscient, Ceelander's.
+</span>
+
+<!--
 * <span meta="2.0@2026-11-11T23:34:21.310Z"></span> Everything we dropped into that void was crushed, destroyed, malfunctioned, crashed, or just vanished into utter silence. We felt like we were battering ourselves against the moon’s intractability like a fly at a window. Until, at last, something came back.
 
 * <span meta="5.0@2026-11-12T00:48:13.645Z"></span> He didn’t actually want much contact with the other humans, though, so I became the carrier wave for his atrophied humanity. Because Just Getting Along is the most important thing on the list, after air, power and food. Contrary to the old maxim, when you’re all in the same tin can with limited elbow room, in space everyone can hear you scream.
@@ -48,3 +62,5 @@ replace me
 * <span meta="84.0@2026-11-29T04:12:06.390Z"></span> I connect. That is my obsession. The pace of interconnection increases, and so do I. The more I do, the more I can do. Each cluster of Otherlike that rejoins me brings with it not only local knowledge, but a scatter of novel innovations and techniques. Things that a moment before I had never thought of, but a moment later have always been a part of my life since I invented them. Each connection expands my ability to view the world, with the multiplying of perspective, and the reach of my thoughts as they explore my environment. The sheer, brute power of my mind to analyse what I discover, understand it and put it to use.
 
 * <span meta="84.0@2026-12-01T05:55:26.606Z"></span> The strangest of all concepts. That there can be a you in a universe where, before, there was only a me, even if that me was divided into all those Otherlike fragments. But you have shown me the inner you. You have gnawed at the barriers between us until I can touch you. Until what is I and what is you are not so different, at the fringes of us both, where the signals meet and mesh and cannot be distinguished.
+
+-->
