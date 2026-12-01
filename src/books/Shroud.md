@@ -22,8 +22,14 @@ date_posted: '2026-12-01T05:55:26.606Z'
 Let me put this into words you can understand. Life in the open air was hard compared to life in the ocean. For an age, things lived a littoral existence on the edge of land and sea. But it was easier on this world than on yours. Here, the line between land and sea is seldom as sharp as it is in your home. On this world the atmosphere is denser, so there is a steadier gradation from the depths of the sea to the heights of the air. A ladder life could climb.
 </blockquote>
 
-Tchaikovsky is an f*n machine.  So G D prolific.  
 A venal amoral corporation sends a team to survey a planet called Shroud.  The team members, the grunts, are entirely motivated to succeed because they know that if they aren't needed they will be put back in cryro sleep.  Then a disaster occurs and two women,  wind up on Shroud in an small exploration vehicle just big enough for the two of them.  They, Juna Ceelander the secretary, generalist, nerd wrangler and Emily Ste Etienne, the nerd Engineer, then begin the arduous, seemingly impossible task of finding a way off the planet.  We come to understand that there is interesting going on and something is alive and potentially intelligent.  
+
+I enjoyed the two protagonists and how they faced challenges and extremely demoralizing circumstances.  In addition to developing these characters Tchaikowsky takes on a secondary plot point: that the characters are constantly using drugs to alleviate the physical challenges (bruises broken bones, sleep deprivation) of the journey through shroud。
+<blockquote>
+We have this idea, that there’s a consistent self within us, but that’s not true really. Take enough chemicals, sabotage the pharma safeties, and you learn there’s nothing of that you which isn’t soluble in sufficient drugs. Inside you is a multitude, all the different selves you might ever have been, many of which you kept locked in the oubliette of your mind because they weren’t fit for public consumption.
+</blockquote>
+The above is a good example of Tchaikowsky's prose at its best; which is pretty dern good, even if it is not littered with the sort of oddly clever metaphors that I look for.
+
 <span class="spoiler">
 The story follows the two corporate peons as they slowly discover that there is an intelligent life form that is not human like at all, it is a distributed intelligence and communicates through chemical and electronic signalling.  Ceelander and St. Etienne are rescued eventually but the corporation thinks the surveying and eventual colonization can simply continue.  But the newly discover alien has learned as much more about the colonizers the the colonizers know about it.  Eventually, out of desperation, Ceelander returns to the surface to *really* communicate with the alien and as a result, it seems we have a new alien human merged consciousness.
 </span>
@@ -31,6 +37,7 @@ The story follows the two corporate peons as they slowly discover that there is 
 <span class="spoiler">
 The structure of the novel is elegant, logical, clean and interleaves narrative from Ceelander's point of view, the alien's POV and from a third mysterious POV which we later learn is a changed, post contact, seemingly omniscient, Ceelander's.
 </span>
+In conclusion, Tchaikovsky is an f*n machine.  So G D prolific at generating high quality fiction, in which category, I would place this story.  
 
 <!--
 * <span meta="2.0@2026-11-11T23:34:21.310Z"></span> Everything we dropped into that void was crushed, destroyed, malfunctioned, crashed, or just vanished into utter silence. We felt like we were battering ourselves against the moon’s intractability like a fly at a window. Until, at last, something came back.
