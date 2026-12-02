@@ -11,8 +11,8 @@ tags:
 img_url: /images/books/City_of_Thieves.jpg
 permalink: /books/BIP_/City_of_Thieves/
 layout: book.njk
-pct_progress: '30.0'
-latest_progress: '2026-11-26T20:34:40.856Z'
+pct_progress: '52.0'
+latest_progress: '2026-12-02T00:04:41.978Z'
 ---
 replace me
 
@@ -23,3 +23,5 @@ replace me
 * <span meta="19.0@2026-11-26T19:20:56.791Z"></span> We walked from stall to stall, eyeing the stacks of leather boots, some still bloody from the feet of the previous owners. Tokarev rifles and pistols were cheap, easily bought with a few rubles or two hundred grams of bread. Lugers and grenades were more expensive, but available if you asked the right person. One stall sold glasses of dirt for one hundred rubles each—Badayev Mud, they called it, taken from the ground under the bombed food warehouse and packed with melted sugar.
 
 * <span meta="30.0@2026-11-26T20:34:40.856Z"></span> I can’t imagine the sex lasted very long—who had the energy for it?—but it seemed to go on half the night, Sonya yelping, Kolya speaking in low tones that I couldn’t hear through the thin walls. He sounded very calm, as if he were reading to her from a newspaper article. I wondered what the hell he was telling her. What do you say to a girl you’re fucking? It seemed like an important thing to know. Maybe he was quoting that writer he was always raving about. Maybe he was telling her about fighting the cannibal and the cannibal’s wife, but that seemed unlikely. I lay in the darkness listening to them, as the wind shook the windows in their frames and the last embers popped in the stove. The loneliest sound in the world is other people making love.
+
+* <span meta="52.0@2026-12-02T00:04:41.978Z"></span> Lara brought us to a small bedroom in the back of the house, where I imagined the valets slept in the time of the emperors. She carried a brass candelabrum with two lit candles, which she rested on the little writing desk. The pine-paneled walls were unadorned, the bunk bed had no sheets on the mattresses, and I almost tripped on the warped floorboards, but the room was warm enough. The narrow windows offered a view of a moonlit toolshed and a wheelbarrow lying on its side in the snow.
