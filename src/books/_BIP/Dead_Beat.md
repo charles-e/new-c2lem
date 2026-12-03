@@ -7,8 +7,8 @@ pages: 483
 publisher: Flatiron Books
 tags:
   - thriller
-img_url: /images/books/Dead_Beat_(Ninth_House_Series_Book_3).jpg
-permalink: /books/BIP_/Dead_Beat_(Ninth_House_Series_Book_3)/
+img_url: /images/books/Dead_Beat.jpg
+permalink: /books/BIP_/Dead_Beat/
 layout: book.njk
 pct_progress: '0.0'
 latest_progress: '2026-12-02T00:00:00.000Z'
