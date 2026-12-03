@@ -14,7 +14,6 @@ pct_progress: '63.5'
 latest_progress: '2026-11-11T19:56:00.649Z'
 date_read: '2026-11-11T19:56:00.649Z'
 date_posted: '2026-11-11T19:56:00.649Z'
-
 ---
 <blockquote>
 Suddenly, for no apparent reason, he felt a wave of despair. Everything was useless. Everything was pointless. My God, he thought, we can’t do a thing! We can’t stop it, we can’t slow it down! No force in the world could contain this blight, he thought in horror. It’s not because we do bad work. And it’s not because they are more clever and cunning than we are. The world is just like that. Man is like that. If it wasn’t the Visit, it would have been something else. Pigs can always find mud.

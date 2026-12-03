@@ -1,7 +1,7 @@
 ---
 title: Dead Beat (Ninth House Series Book 3)
 author: 'Bardugo, Leigh'
-date_started: '2026-12-02T00:00:00.000Z'
+date_started: '2026-11-30T00:00:00.000Z'
 src: lvccld
 pages: 483
 publisher: Flatiron Books

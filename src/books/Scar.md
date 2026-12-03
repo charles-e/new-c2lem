@@ -16,9 +16,8 @@ permalink: /books/Scar/
 layout: book.njk
 pct_progress: '100.0'
 latest_progress: '2026-11-05T19:42:24.128Z'
-date_read:  '2026-11-05T19:42:24.128Z'
-date_posted:  '2026-11-06T19:42:24.128Z'
-
+date_read: '2026-11-05T19:42:24.128Z'
+date_posted: '2026-11-06T19:42:24.128Z'
 ---
 <blockquote>
 Her hands were shaking. She gritted her teeth, furious at that, and ran her hands over her swept-back hair and exhaled, but she could not stop herself from trembling. She had to press her pen quite hard upon the paper so that the trembling would not make her words illegible. She scrawled a single quick sentence, then stopped suddenly, and stared at it, and could not write any more. She read what she had written, again and again. Tomorrow they flog me.

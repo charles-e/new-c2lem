@@ -12,7 +12,6 @@ tags:
   - adventure
   - thriller
   - afro-futurist
-
 img_url: /images/books/Fist_of_Memory.jpg
 permalink: /books/Fist_of_Memory/
 layout: book.njk
