@@ -1,5 +1,5 @@
 ---
-title: 'Hell Bent: A Novel (Ninth House Series Book 2)'
+title: 'Hell Bent: A Novel'
 author: 'Bardugo, Leigh'
 date_started: '2026-12-02T00:00:00.000Z'
 src: lvccld
