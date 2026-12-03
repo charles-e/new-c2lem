@@ -1,5 +1,5 @@
 ---
-title: Dead Beat (Ninth House Series Book 3)
+title: Dead Beat
 author: 'Bardugo, Leigh'
 date_started: '2026-11-30T00:00:00.000Z'
 src: lvccld
