@@ -2,9 +2,10 @@
 title: 'Hell Bent: A Novel'
 author: 'Bardugo, Leigh'
 date_started: '2026-12-02T00:00:00.000Z'
+series: The Ninth House #2
 src: lvccld
 pages: 486
-published: 2025
+published: 2023
 publisher: Flatiron Books
 format: kindle
 tags: 

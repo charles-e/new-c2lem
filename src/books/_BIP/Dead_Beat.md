@@ -2,6 +2,7 @@
 title: Dead Beat
 author: 'Bardugo, Leigh'
 date_started: '2026-11-30T00:00:00.000Z'
+series: The Ninth House #3
 src: lvccld
 pages: 483
 publisher: Flatiron Books
