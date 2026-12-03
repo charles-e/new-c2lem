@@ -7,9 +7,12 @@ pages: 486
 published: 2025
 publisher: Flatiron Books
 format: kindle
-tags: []
-img_url: /images/books/Hell_Bent:_A_Novel_(Ninth_House_Series_Book_2).jpg
-permalink: /books/BIP_/Hell_Bent:_A_Novel_(Ninth_House_Series_Book_2)/
+tags: 
+  - horror
+  - thriller
+  - detective
+img_url: /images/books/Hell_Bent:_A_Novel.jpg
+permalink: /books/BIP_/Hell_Bent/
 layout: book.njk
 pct_progress: '0.0'
 latest_progress: '2026-12-02T00:00:00.000Z'
