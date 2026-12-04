@@ -11,8 +11,8 @@ tags:
 img_url: /images/books/City_of_Thieves.jpg
 permalink: /books/BIP_/City_of_Thieves/
 layout: book.njk
-pct_progress: '52.0'
-latest_progress: '2026-12-02T00:04:41.978Z'
+pct_progress: '57.0'
+latest_progress: '2026-12-04T13:37:28.373Z'
 ---
 I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?
 
@@ -25,3 +25,5 @@ I mean what do I expect from the dude who adapted [Game of Thrones](https://www.
 * <span meta="30.0@2026-11-26T20:34:40.856Z"></span> I can’t imagine the sex lasted very long—who had the energy for it?—but it seemed to go on half the night, Sonya yelping, Kolya speaking in low tones that I couldn’t hear through the thin walls. He sounded very calm, as if he were reading to her from a newspaper article. I wondered what the hell he was telling her. What do you say to a girl you’re fucking? It seemed like an important thing to know. Maybe he was quoting that writer he was always raving about. Maybe he was telling her about fighting the cannibal and the cannibal’s wife, but that seemed unlikely. I lay in the darkness listening to them, as the wind shook the windows in their frames and the last embers popped in the stove. The loneliest sound in the world is other people making love.
 
 * <span meta="52.0@2026-12-02T00:04:41.978Z"></span> Lara brought us to a small bedroom in the back of the house, where I imagined the valets slept in the time of the emperors. She carried a brass candelabrum with two lit candles, which she rested on the little writing desk. The pine-paneled walls were unadorned, the bunk bed had no sheets on the mattresses, and I almost tripped on the warped floorboards, but the room was warm enough. The narrow windows offered a view of a moonlit toolshed and a wheelbarrow lying on its side in the snow.
+
+* <span meta="57.0@2026-12-04T13:37:28.373Z"></span> “Is she yours?” Kolya asked Korsakov, after Vika had stepped inside the farmhouse. “Are you joking? That one’s more boy than girl.” “Good,” said Kolya, punching me in the arm. “Because I think my friend here has a crush.” Korsakov glanced at me and began to laugh. I always hated when people laughed at me, but this time I welcomed his amusement. I knew he wasn’t going to kill us. “Best of luck to you, boy. Just remember, she can shoot your eyes out from half a kilometer.”
