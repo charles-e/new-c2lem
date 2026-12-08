@@ -11,8 +11,8 @@ tags:
 img_url: /images/books/City_of_Thieves.jpg
 permalink: /books/BIP_/City_of_Thieves/
 layout: book.njk
-pct_progress: '64.0'
-latest_progress: '2026-12-08T06:13:18.570Z'
+pct_progress: '65.0'
+latest_progress: '2026-12-08T06:20:12.355Z'
 ---
 I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?
 
@@ -31,3 +31,5 @@ I mean what do I expect from the dude who adapted [Game of Thrones](https://www.
 * <span meta="62.0@2026-12-08T01:25:18.815Z"></span> “Talent must be a fanatical mistress. She’s beautiful; when you’re with her, people watch you, they notice. But she bangs on your door at odd hours, and she disappears for long stretches, and she has no patience for the rest of your existence: your wife, your children, your friends. She is the most thrilling evening of your week, but some day she will leave you for good. One night, after she’s been gone for years, you will see her on the arm of a younger man, and she will pretend not to recognize you.”
 
 * <span meta="64.0@2026-12-08T06:13:18.570Z"></span> Kolya seemed fearless, but everyone has fear in them somewhere; fear is part of our inheritance. Aren’t we descended from timid little shrews who cowered in the shadows while the great beasts stomped past? Cannibals and Nazis didn’t make Kolya nervous, but the threat of embarrassment did—the possibility that a stranger might laugh at the lines he’d written.
+
+* <span meta="65.0@2026-12-08T06:20:12.355Z"></span> The defeated man would leave the party soon, but leaving too quickly would seem like bad sportsmanship, a sulking form of cowardice, so he would wait an agonizing twenty minutes while everyone around him studiously avoided mentioning his poem, as if it were a brutal fart that no one was rude enough to acknowledge. Finally he would thank my mother for her food and hospitality, smiling but not looking her in the eye, and hustle out the door, knowing that the minute he left everyone would joke about the atrocity he’d unveiled, what a horror, what a lumpy sack of pretension and artifice.
