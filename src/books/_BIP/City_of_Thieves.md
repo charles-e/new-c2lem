@@ -11,8 +11,8 @@ tags:
 img_url: /images/books/City_of_Thieves.jpg
 permalink: /books/BIP_/City_of_Thieves/
 layout: book.njk
-pct_progress: '57.0'
-latest_progress: '2026-12-04T13:37:28.373Z'
+pct_progress: '62.0'
+latest_progress: '2026-12-08T01:25:18.815Z'
 ---
 I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?
 
@@ -27,3 +27,5 @@ I mean what do I expect from the dude who adapted [Game of Thrones](https://www.
 * <span meta="52.0@2026-12-02T00:04:41.978Z"></span> Lara brought us to a small bedroom in the back of the house, where I imagined the valets slept in the time of the emperors. She carried a brass candelabrum with two lit candles, which she rested on the little writing desk. The pine-paneled walls were unadorned, the bunk bed had no sheets on the mattresses, and I almost tripped on the warped floorboards, but the room was warm enough. The narrow windows offered a view of a moonlit toolshed and a wheelbarrow lying on its side in the snow.
 
 * <span meta="57.0@2026-12-04T13:37:28.373Z"></span> “Is she yours?” Kolya asked Korsakov, after Vika had stepped inside the farmhouse. “Are you joking? That one’s more boy than girl.” “Good,” said Kolya, punching me in the arm. “Because I think my friend here has a crush.” Korsakov glanced at me and began to laugh. I always hated when people laughed at me, but this time I welcomed his amusement. I knew he wasn’t going to kill us. “Best of luck to you, boy. Just remember, she can shoot your eyes out from half a kilometer.”
+
+* <span meta="62.0@2026-12-08T01:25:18.815Z"></span> “Talent must be a fanatical mistress. She’s beautiful; when you’re with her, people watch you, they notice. But she bangs on your door at odd hours, and she disappears for long stretches, and she has no patience for the rest of your existence: your wife, your children, your friends. She is the most thrilling evening of your week, but some day she will leave you for good. One night, after she’s been gone for years, you will see her on the arm of a younger man, and she will pretend not to recognize you.”
