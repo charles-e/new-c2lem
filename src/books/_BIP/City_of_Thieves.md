@@ -11,8 +11,8 @@ tags:
 img_url: /images/books/City_of_Thieves.jpg
 permalink: /books/BIP_/City_of_Thieves/
 layout: book.njk
-pct_progress: '62.0'
-latest_progress: '2026-12-08T01:25:18.815Z'
+pct_progress: '64.0'
+latest_progress: '2026-12-08T06:13:18.570Z'
 ---
 I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?
 
@@ -29,3 +29,5 @@ I mean what do I expect from the dude who adapted [Game of Thrones](https://www.
 * <span meta="57.0@2026-12-04T13:37:28.373Z"></span> “Is she yours?” Kolya asked Korsakov, after Vika had stepped inside the farmhouse. “Are you joking? That one’s more boy than girl.” “Good,” said Kolya, punching me in the arm. “Because I think my friend here has a crush.” Korsakov glanced at me and began to laugh. I always hated when people laughed at me, but this time I welcomed his amusement. I knew he wasn’t going to kill us. “Best of luck to you, boy. Just remember, she can shoot your eyes out from half a kilometer.”
 
 * <span meta="62.0@2026-12-08T01:25:18.815Z"></span> “Talent must be a fanatical mistress. She’s beautiful; when you’re with her, people watch you, they notice. But she bangs on your door at odd hours, and she disappears for long stretches, and she has no patience for the rest of your existence: your wife, your children, your friends. She is the most thrilling evening of your week, but some day she will leave you for good. One night, after she’s been gone for years, you will see her on the arm of a younger man, and she will pretend not to recognize you.”
+
+* <span meta="64.0@2026-12-08T06:13:18.570Z"></span> Kolya seemed fearless, but everyone has fear in them somewhere; fear is part of our inheritance. Aren’t we descended from timid little shrews who cowered in the shadows while the great beasts stomped past? Cannibals and Nazis didn’t make Kolya nervous, but the threat of embarrassment did—the possibility that a stranger might laugh at the lines he’d written.
