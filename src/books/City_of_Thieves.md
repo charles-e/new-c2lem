@@ -17,7 +17,6 @@ date_read: '2026-12-09T01:28:39.167Z'
 date_posted: '2026-12-09T01:28:39.167Z'
 ---
 
-
 Set in WWII at an advanced point during the siege of Leningrad, an autochthonous 17-yo Jew, Lev, and a 20-yo AWOL soldier, Kolya, caught by the army in their transgressions (Lev looted a dead German), encounter a Colonel who, instead of having them killed, gives them the task of finding a dozen eggs (during a famine!).  The rest of the story is of their adventures as they quest to find the eggs in order to avoid the original, much more terminal punishment.  Lev is small for his age, a virgin, while Kolya is mature fairly sexually experienced and they are almost immediately bonded as friends, with Kolya the charismatic teacher.  But not exactly, Lev has no experience with women while Koyla is an aspiring author with fear of failure such that he has made up an imaginary author whom he uses as a fig leaf excuse in order to ask Lev's opinion of his prose and plot ideas.  
 
 <blockquote>
