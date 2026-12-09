@@ -11,8 +11,8 @@ tags:
 img_url: /images/books/City_of_Thieves.jpg
 permalink: /books/BIP_/City_of_Thieves/
 layout: book.njk
-pct_progress: '65.0'
-latest_progress: '2026-12-08T06:25:08.162Z'
+pct_progress: '97.0'
+latest_progress: '2026-12-09T01:28:39.167Z'
 ---
 I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?
 
@@ -37,3 +37,5 @@ I mean what do I expect from the dude who adapted [Game of Thrones](https://www.
 * <span meta="65.0@2026-12-08T06:22:44.692Z"></span> If the astronomers were right and the universe is clogged with stars, many of them far larger than our sun, and if light traveled forever without slowing or fading, why didn’t the sky shine every minute of the day?
 
 * <span meta="65.0@2026-12-08T06:25:08.162Z"></span> At this point I think that Kolya will die.
+
+* <span meta="97.0@2026-12-09T01:28:39.167Z"></span> “Can you believe it? Shot in the ass by my own people.” I wanted to say something, to make some stupid joke to distract him. I should have said something, I wish that I had, even though I still can’t think of the right words. If I told him that I loved him, would he have winked and said, “No wonder your hand’s on my ass?” Even Kolya couldn’t hold the smile for long. He closed his eyes again. When he spoke, his mouth was very dry, his lips sticking together as he tried to form the words. “It’s not the way I pictured it,” he told me.
