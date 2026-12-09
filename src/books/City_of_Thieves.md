@@ -13,9 +13,20 @@ permalink: /books/City_of_Thieves/
 layout: book.njk
 pct_progress: '97.0'
 latest_progress: '2026-12-09T01:28:39.167Z'
+date_read: '2026-12-09T01:28:39.167Z'
+date_posted: '2026-12-09T01:28:39.167Z'
 ---
-I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?
 
+
+Set in WWII at an advanced point during the siege of Leningrad, an autochthonous 17-yo jew, Lev, and a 20-yo AWOL soldier, Kolya, caught by the army in their transgressions (Lev looted a dead German), encounter a Colonel who, instead of having them killed, gives them the task of finding a dozen eggs (during a famine!).  The rest of the story of their adventures as they quest to find the eggs in order to avoid the original, much more terminal punishment.  Lev is small for his age, a virgin, while Kolya is mature fairly sexually experienced and they are almost immediately bonded as friends with Kolya the charismatic teacher.  But not exactly, Lev has no experience with women while Koyla is an aspiring author with fear of failure such that he has made up an imaginary author whom he uses as a fig leaf excuse in order to ask Lev's opinion of his prose and plot ideas.  
+
+<blockquote>
+Talent must be a fanatical mistress. She’s beautiful; when you’re with her, people watch you, they notice. But she bangs on your door at odd hours, and she disappears for long stretches, and she has no patience for the rest of your existence: your wife, your children, your friends. She is the most thrilling evening of your week, but some day she will leave you for good. One night, after she’s been gone for years, you will see her on the arm of a younger man, and she will pretend not to recognize you.
+</blockquote>
+
+That quote right above is just so nice.  I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?  This book is filled with gallows humor with any Thrones fan will appreciate.
+
+<!--
 * <span meta="8.0@2026-11-25T22:54:11.909Z"></span> As siege-hardened as I believed I was before my arrest, the truth was that I had no more courage in January than I had in June— contrary to popular belief, the experience of terror does not make you braver. Perhaps, though, it is easier to hide your fear when you’re afraid all the time.
 
 * <span meta="10.0@2026-11-25T23:01:42.695Z"></span> I’ve always envied people who sleep easily. Their brains must be cleaner, the floorboards of the skull well swept, all the little monsters closed up in a steamer trunk at the foot of the bed. I was born an insomniac and that’s the way I’ll die, wasting thousands of hours along the way longing for unconsciousness, longing for a rubber mallet to crack me in the head, not so hard, not hard enough to do any damage, just a good whack to put me down for the night.
@@ -39,3 +50,5 @@ I mean what do I expect from the dude who adapted [Game of Thrones](https://www.
 * <span meta="65.0@2026-12-08T06:25:08.162Z"></span> At this point I think that Kolya will die.
 
 * <span meta="97.0@2026-12-09T01:28:39.167Z"></span> “Can you believe it? Shot in the ass by my own people.” I wanted to say something, to make some stupid joke to distract him. I should have said something, I wish that I had, even though I still can’t think of the right words. If I told him that I loved him, would he have winked and said, “No wonder your hand’s on my ass?” Even Kolya couldn’t hold the smile for long. He closed his eyes again. When he spoke, his mouth was very dry, his lips sticking together as he tried to form the words. “It’s not the way I pictured it,” he told me.
+
+-->
