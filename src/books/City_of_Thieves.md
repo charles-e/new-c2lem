@@ -24,7 +24,7 @@ Set in WWII at an advanced point during the siege of Leningrad, an autochthonous
 Talent must be a fanatical mistress. She’s beautiful; when you’re with her, people watch you, they notice. But she bangs on your door at odd hours, and she disappears for long stretches, and she has no patience for the rest of your existence: your wife, your children, your friends. She is the most thrilling evening of your week, but some day she will leave you for good. One night, after she’s been gone for years, you will see her on the arm of a younger man, and she will pretend not to recognize you.
 </blockquote>
 
-That quote right above is just so nice.  I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?  This book is filled with gallows humor with any Thrones fan will appreciate.
+That quote right above is just so nice.  I mean what do I expect from the dude who adapted [Game of Thrones](https://www.imdb.com/title/tt0944947/)?  This book is filled with gallows humor which any Thrones fan will appreciate.
 
 <!--
 * <span meta="8.0@2026-11-25T22:54:11.909Z"></span> As siege-hardened as I believed I was before my arrest, the truth was that I had no more courage in January than I had in June— contrary to popular belief, the experience of terror does not make you braver. Perhaps, though, it is easier to hide your fear when you’re afraid all the time.
