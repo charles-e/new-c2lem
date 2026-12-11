@@ -46,7 +46,7 @@ But stuff happens: Eitan sends Stern to "collect" from a vampire, which is a dis
 </blockquote>
 
 The vampire is still a loose end for the sequel where maybe Stern and Darlington will finally hook up.
-
+<!--
 * <span meta="15.0@2026-12-04T13:25:37.527Z"></span> Her mother looked happy and golden, her blond hair freshly highlighted, her soft arms tanned. She looked like a stranger. The Mira Alex knew lived in a constant state of worry for her angry, crazy daughter. This woman’s daughter went to Yale. She had a summer job. She texted photos of her roommates and new spring flowers and noodle bowls.
 
 * <span meta="99.0@2026-12-10T23:59:44.289Z"></span> “Darlington’s right,” said Turner. “This thing is a menace. And we’re responsible for its presence here. We need to put it down. It’s dangerous.” 
@@ -66,3 +66,4 @@ The vampire is still a loose end for the sequel where maybe Stern and Darlington
 “He’s barely a squirt gun.” “It could all be an act,” Darlington growled. 
 
 “Should I put on some tunes?” Tripp asked.
+-->
