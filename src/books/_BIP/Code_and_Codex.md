@@ -14,7 +14,7 @@ img_url: /images/books/Code_and_Codex.jpg
 permalink: /books/BIP_/Code_and_Codex/
 layout: book.njk
 pct_progress: '9.9'
-latest_progress: '2026-12-11T05:58:11.215Z'
+latest_progress: '2026-12-11T06:35:55.391Z'
 ---
 replace me
 
@@ -25,3 +25,6 @@ Valentina's settling in consisted of entertaining the cat, not entirely voluntar
 The captain was as good as their word, sending a crew member to provide a makeshift litter box, scratching post, and small selection of cat toys, presumably ordered from the ship's printer. Valentina considered asking what incident had caused cat paraphernalia to be included as part of the printer's library, then decided the answer would depress her.
 
 * <span meta="9.9@2026-12-11T05:58:11.215Z"></span> Every child in the Censorate grew up with horror stories of lacunae the way households of generations past might have told wayward individuals they'd be snatched by the Sidhe, seduced and sucked dry by a huli jing, or fed to underemployed grues. Every child, and most adults, believed that unchecked lacunae gnawed at the poorly hemmed edges of reality, endangering even the wealthy and well-behaved with dissociative fugue, chromatic aberration, unexplained new cases of astigmatism. Vigilance, said the teachers and tutors, said the neighborhood touts, was necessary to ensure that lacunae would not chew citizens hollow from the inside, like epicurean parasite worms.
+
+* <span meta="9.9@2026-12-11T06:35:55.391Z"></span> The dea Reginas need not have worried. Valentina was grateful. She yearned to duel the way operating systems yearn to throw kernel panics.
+The rest of her education, and her obligations, were a small price for the right to carry a blade of erasure.
