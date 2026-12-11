@@ -11,9 +11,13 @@ tags: []
 img_url: /images/books/Heart_in_Winter:_A_Novel.jpg
 permalink: /books/BIP_/Heart_in_Winter:_A_Novel/
 layout: book.njk
-pct_progress: '2.0'
-latest_progress: '2026-12-11T01:30:54.314Z'
+pct_progress: '9.1'
+latest_progress: '2026-12-11T06:56:34.543Z'
 ---
 replace me
 
 * <span meta="2.0@2026-12-11T01:30:54.314Z"></span> She lit a long taper and put it to the bowl of the pipe and heated it and raising himself onto an elbow Tom Rourke drew deeply into his lungs the beautiful chaudul. He glazed into the good light. He saw himself there as he exhaled. Very handsome when high. Face on him like a tortured saint.
+
+* <span meta="9.1@2026-12-11T06:56:34.543Z"></span> Fat Con was in his realm and glory. He paraded the counter at the M&M in sacramental mode.
+He bestowed forgiveness with his greasy plates.
+He lacked only the thurible. He leaned in again to confer
