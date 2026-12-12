@@ -13,8 +13,8 @@ tags:
 img_url: /images/books/Code_and_Codex.jpg
 permalink: /books/BIP_/Code_and_Codex/
 layout: book.njk
-pct_progress: '9.9'
-latest_progress: '2026-12-11T06:35:55.391Z'
+pct_progress: '22.0'
+latest_progress: '2026-12-12T18:15:44.121Z'
 ---
 replace me
 
@@ -28,3 +28,5 @@ The captain was as good as their word, sending a crew member to provide a makesh
 
 * <span meta="9.9@2026-12-11T06:35:55.391Z"></span> The dea Reginas need not have worried. Valentina was grateful. She yearned to duel the way operating systems yearn to throw kernel panics.
 The rest of her education, and her obligations, were a small price for the right to carry a blade of erasure.
+
+* <span meta="22.0@2026-12-12T18:15:44.121Z"></span> A conscientious chronicler would have remembered the dead, present in the way of negative space. Aurelia, ever thorough, had arranged for Melisande and her marines to pulverize the cadavers, pry loose any useful stigmata. In the aftermath of the coup, Aurelia had fattened the black hole with them, counting on it to obliterate data presented to it. The books and inscriptions had chewed into sludge any treasonous utterances, questionable sentiments, obnoxious slogans.
