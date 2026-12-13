@@ -11,8 +11,8 @@ tags: []
 img_url: /images/books/Heart_in_Winter:_A_Novel.jpg
 permalink: /books/BIP_/Heart_in_Winter:_A_Novel/
 layout: book.njk
-pct_progress: '9.1'
-latest_progress: '2026-12-11T06:56:34.543Z'
+pct_progress: '19.5'
+latest_progress: '2026-12-13T04:18:14.061Z'
 ---
 replace me
 
@@ -21,3 +21,5 @@ replace me
 * <span meta="9.1@2026-12-11T06:56:34.543Z"></span> Fat Con was in his realm and glory. He paraded the counter at the M&M in sacramental mode.
 He bestowed forgiveness with his greasy plates.
 He lacked only the thurible. He leaned in again to confer
+
+* <span meta="19.5@2026-12-13T04:18:14.061Z"></span> it. He didn't look too strong. He was thin and whippety kind of and he had eyes that were real bright like some elfin creature just crawl out of a forest tale of the olden times. But she liked his voice and clothes and his nutty smile the way it lit up his face all lantern bright.
