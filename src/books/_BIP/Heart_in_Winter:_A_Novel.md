@@ -11,8 +11,8 @@ tags: []
 img_url: /images/books/Heart_in_Winter:_A_Novel.jpg
 permalink: /books/BIP_/Heart_in_Winter:_A_Novel/
 layout: book.njk
-pct_progress: '64.3'
-latest_progress: '2026-12-19T03:34:55.445Z'
+pct_progress: '66.1'
+latest_progress: '2026-12-19T03:42:57.517Z'
 ---
 replace me
 
@@ -29,3 +29,5 @@ The rain needled his tace with hard pointed questions. It would be accurate to r
 
 * <span meta="64.3@2026-12-19T03:34:55.445Z"></span> Tom Rourke walked the streets of the new town.
 The rain needled his tace with hard pointed questions. It would be accurate to remark that he was not entirely gathered in himself. He believed again in the territories of heaven and hell.
+
+* <span meta="66.1@2026-12-19T03:42:57.517Z"></span> tains to the north and east. The valley in the night was a great silent stage. The story could turn in any direction yet. If there was danger and cruelty around here in good supply, there was a surplus of possibility, too, and of hope. Anything could happen if you just aimed yourself in the right direction and you could get to a whole lot of places pretty fast from here—
