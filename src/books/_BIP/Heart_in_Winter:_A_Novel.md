@@ -11,8 +11,8 @@ tags: []
 img_url: /images/books/Heart_in_Winter:_A_Novel.jpg
 permalink: /books/BIP_/Heart_in_Winter:_A_Novel/
 layout: book.njk
-pct_progress: '71.0'
-latest_progress: '2026-12-19T04:03:51.613Z'
+pct_progress: '90.6'
+latest_progress: '2026-12-19T22:03:29.816Z'
 ---
 replace me
 
@@ -40,3 +40,7 @@ Det här är hästskit.
 Now that's a bunch of horseshit.
 Lycka är inte det vanliga mänskliga uppnåendet.
 Happiness ain't generally how it works out for folks.
+
+* <span meta="90.6@2026-12-19T22:03:29.816Z"></span> ecstatic in the small hours on dopeblown travels.
+They succumbed to the tormentations of gowl.
+They were endlessly a source of maudlin fascination to themselves. They trotted out their stories in these circling and disputatious versions, and always with sombre refrain.
