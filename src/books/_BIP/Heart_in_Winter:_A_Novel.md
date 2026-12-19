@@ -11,8 +11,8 @@ tags: []
 img_url: /images/books/Heart_in_Winter:_A_Novel.jpg
 permalink: /books/BIP_/Heart_in_Winter:_A_Novel/
 layout: book.njk
-pct_progress: '66.1'
-latest_progress: '2026-12-19T03:42:57.517Z'
+pct_progress: '71.0'
+latest_progress: '2026-12-19T04:03:51.613Z'
 ---
 replace me
 
@@ -31,3 +31,12 @@ The rain needled his tace with hard pointed questions. It would be accurate to r
 The rain needled his tace with hard pointed questions. It would be accurate to remark that he was not entirely gathered in himself. He believed again in the territories of heaven and hell.
 
 * <span meta="66.1@2026-12-19T03:42:57.517Z"></span> tains to the north and east. The valley in the night was a great silent stage. The story could turn in any direction yet. If there was danger and cruelty around here in good supply, there was a surplus of possibility, too, and of hope. Anything could happen if you just aimed yourself in the right direction and you could get to a whole lot of places pretty fast from here—
+
+* <span meta="71.0@2026-12-19T04:03:51.613Z"></span> In a country like this, the boy said, all they give you is fairy tales.
+De kommer att berätta är att lycka är möjlig
+ch i själva verket är det ditt öde.
+In this country? the boy said. They'll tell you that you can be happy. That it's your right and destiny.
+Det här är hästskit.
+Now that's a bunch of horseshit.
+Lycka är inte det vanliga mänskliga uppnåendet.
+Happiness ain't generally how it works out for folks.
