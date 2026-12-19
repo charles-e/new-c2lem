@@ -11,8 +11,8 @@ tags: []
 img_url: /images/books/Heart_in_Winter:_A_Novel.jpg
 permalink: /books/BIP_/Heart_in_Winter:_A_Novel/
 layout: book.njk
-pct_progress: '62.5'
-latest_progress: '2026-12-19T03:30:25.914Z'
+pct_progress: '64.3'
+latest_progress: '2026-12-19T03:34:55.445Z'
 ---
 replace me
 
@@ -25,4 +25,7 @@ He lacked only the thurible. He leaned in again to confer
 * <span meta="19.5@2026-12-13T04:18:14.061Z"></span> it. He didn't look too strong. He was thin and whippety kind of and he had eyes that were real bright like some elfin creature just crawl out of a forest tale of the olden times. But she liked his voice and clothes and his nutty smile the way it lit up his face all lantern bright.
 
 * <span meta="62.5@2026-12-19T03:30:25.914Z"></span> Tom Rourke walked the streets of the new town.
+The rain needled his tace with hard pointed questions. It would be accurate to remark that he was not entirely gathered in himself. He believed again in the territories of heaven and hell.
+
+* <span meta="64.3@2026-12-19T03:34:55.445Z"></span> Tom Rourke walked the streets of the new town.
 The rain needled his tace with hard pointed questions. It would be accurate to remark that he was not entirely gathered in himself. He believed again in the territories of heaven and hell.
