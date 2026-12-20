@@ -16,10 +16,13 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '3.2'
-latest_progress: '2026-12-20T06:03:52.651Z'
+pct_progress: '3.4'
+latest_progress: '2026-12-20T06:08:06.706Z'
 ---
 replace me
 
 * <span meta="3.2@2026-12-20T06:03:52.651Z"></span> "Readership" was invested with the dignity of
 "Lordship" and fearsomeness of "Battleship" when deployed in official communications from The Newspaper's editorial offices, usually anent some sort of threat to Owen's bank account. The Readership were thus, in a sense, forever shadowing Owen, to the point where the sedulous attentions of Ivan, Svetlana, and Colonel Epaulets were as nothing. Viewing the ring clasped
+
+* <span meta="3.4@2026-12-20T06:08:06.706Z"></span> Could one have proper craic with these people?
+Etiquette was here a riddle. The Academician was as insistent on being addressed as such as any imperialist lackey with a title and a string of letters fore and aft of his name. And yet he took no little pride in, and wanted it to be seen, that he was capable of building things with his own rugged hands.
