@@ -16,8 +16,8 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '3.4'
-latest_progress: '2026-12-20T06:08:06.706Z'
+pct_progress: '7.4'
+latest_progress: '2026-12-21T05:08:13.522Z'
 ---
 replace me
 
@@ -26,3 +26,6 @@ replace me
 
 * <span meta="3.4@2026-12-20T06:08:06.706Z"></span> Could one have proper craic with these people?
 Etiquette was here a riddle. The Academician was as insistent on being addressed as such as any imperialist lackey with a title and a string of letters fore and aft of his name. And yet he took no little pride in, and wanted it to be seen, that he was capable of building things with his own rugged hands.
+
+* <span meta="7.4@2026-12-21T05:08:13.522Z"></span> After the stop at the vast hole in the ground, the colonel had forced his way into the Conveyance, the better to keep an eye on Owen and his running conversation with Lek. His fascination with how Owen saw things was nearly pornographic. Owen's budding relationship with Lek was its cynosure. Owen very much wished to see the thing through in a way that would keep Lek out
+of trouble.
