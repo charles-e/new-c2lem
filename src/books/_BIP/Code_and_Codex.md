@@ -13,8 +13,8 @@ tags:
 img_url: /images/books/Code_and_Codex.jpg
 permalink: /books/BIP_/Code_and_Codex/
 layout: book.njk
-pct_progress: '35.0'
-latest_progress: '2026-12-16T18:02:48.676Z'
+pct_progress: '50.4'
+latest_progress: '2026-12-21T03:16:12.240Z'
 ---
 replace me
 
@@ -32,3 +32,6 @@ The rest of her education, and her obligations, were a small price for the right
 * <span meta="22.0@2026-12-12T18:15:44.121Z"></span> A conscientious chronicler would have remembered the dead, present in the way of negative space. Aurelia, ever thorough, had arranged for Melisande and her marines to pulverize the cadavers, pry loose any useful stigmata. In the aftermath of the coup, Aurelia had fattened the black hole with them, counting on it to obliterate data presented to it. The books and inscriptions had chewed into sludge any treasonous utterances, questionable sentiments, obnoxious slogans.
 
 * <span meta="35.0@2026-12-16T18:02:48.676Z"></span> This had disadvantages. She had received extensive training on shutting out distractions, from footsteps to fuck-yous to straight-up unhinged fucking. The audio processors were supposed to apply noise reduction, auto-tuning, band-pass filters. She had acceded to all of this with a resentment she was dimly aware of, like a sour detritus of tea leaves and tannins when shed secretly hoped for water.
+
+* <span meta="50.4@2026-12-21T03:16:12.240Z"></span> It was a long walk, and a tiring one, to the town where shed grown up. Fortunately, the dea Reginas had spared no expense in outfitting her, although her clothes were already stained and scuffed. Valentina could navigate without a serva, having grown up without one, glanced backward, like Orpheus and his reactionary longing, time and again to make sure she knew the path back to the estate, for all that she planned never to return.
+We know what became of Eurydice, as Valentina did not.
