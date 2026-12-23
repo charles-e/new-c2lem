@@ -13,8 +13,8 @@ tags:
 img_url: /images/books/Code_and_Codex.jpg
 permalink: /books/BIP_/Code_and_Codex/
 layout: book.njk
-pct_progress: '50.4'
-latest_progress: '2026-12-21T03:16:12.240Z'
+pct_progress: '58.9'
+latest_progress: '2026-12-23T17:41:07.901Z'
 ---
 replace me
 
@@ -35,3 +35,6 @@ The rest of her education, and her obligations, were a small price for the right
 
 * <span meta="50.4@2026-12-21T03:16:12.240Z"></span> It was a long walk, and a tiring one, to the town where shed grown up. Fortunately, the dea Reginas had spared no expense in outfitting her, although her clothes were already stained and scuffed. Valentina could navigate without a serva, having grown up without one, glanced backward, like Orpheus and his reactionary longing, time and again to make sure she knew the path back to the estate, for all that she planned never to return.
 We know what became of Eurydice, as Valentina did not.
+
+* <span meta="58.9@2026-12-23T17:41:07.901Z"></span> I have lost nothing instead of I have lost nothing that mattered instead of I have lost nothing that I wanted to matter-
+Instead of I have lost everything but I will spackle it over with hounds and heartsease, with rue and savory, with runes and sorcery, with chirigami paper speckled and discolored by its own impurities.
