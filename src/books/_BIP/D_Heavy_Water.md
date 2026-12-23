@@ -16,8 +16,8 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '7.4'
-latest_progress: '2026-12-21T05:08:13.522Z'
+pct_progress: '12.3'
+latest_progress: '2026-12-23T17:26:54.629Z'
 ---
 Stephenson loves his archaic vocabulary: "anent", "craic", "cynosure".....
 
@@ -29,3 +29,6 @@ Etiquette was here a riddle. The Academician was as insistent on being addressed
 
 * <span meta="7.4@2026-12-21T05:08:13.522Z"></span> After the stop at the vast hole in the ground, the colonel had forced his way into the Conveyance, the better to keep an eye on Owen and his running conversation with Lek. His fascination with how Owen saw things was nearly pornographic. Owen's budding relationship with Lek was its cynosure. Owen very much wished to see the thing through in a way that would keep Lek out
 of trouble.
+
+* <span meta="12.3@2026-12-23T17:26:54.629Z"></span> Shall I compare thee to a spring's day? Owen wondered, but then thought better of it. This was more like a winter's day in Scotland. Better than one in Russia, but to introduce spring to the discourse was to invoke many staples of vernal poesy that were inapposite here: thawing, sprouting, twittering, chlorophyll, coming back from the dead. Still the sunlight did him a world of good.
+For weeks he had been swimming in atramental night, unable to write about it because of too much, not too
