@@ -16,8 +16,8 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '12.3'
-latest_progress: '2026-12-23T17:26:54.629Z'
+pct_progress: '38.4'
+latest_progress: '2026-12-25T14:08:49.769Z'
 ---
 Stephenson loves his archaic vocabulary: "anent", "craic", "cynosure".....
 
@@ -32,3 +32,5 @@ of trouble.
 
 * <span meta="12.3@2026-12-23T17:26:54.629Z"></span> Shall I compare thee to a spring's day? Owen wondered, but then thought better of it. This was more like a winter's day in Scotland. Better than one in Russia, but to introduce spring to the discourse was to invoke many staples of vernal poesy that were inapposite here: thawing, sprouting, twittering, chlorophyll, coming back from the dead. Still the sunlight did him a world of good.
 For weeks he had been swimming in atramental night, unable to write about it because of too much, not too
+
+* <span meta="38.4@2026-12-25T14:08:49.769Z"></span> ers. Owen got there only after the last chair had been taken, so contented himself with sipping a glass of soda water while strolling up and down the shady side of the street. He couldn't follow what was being said on the radio, but "Franco" and "Africa" kept jutting out of the noise like rocks from surf.
