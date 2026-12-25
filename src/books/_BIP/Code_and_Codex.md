@@ -13,8 +13,8 @@ tags:
 img_url: /images/books/Code_and_Codex.jpg
 permalink: /books/BIP_/Code_and_Codex/
 layout: book.njk
-pct_progress: '58.9'
-latest_progress: '2026-12-23T17:41:07.901Z'
+pct_progress: '64.3'
+latest_progress: '2026-12-25T01:13:13.580Z'
 ---
 replace me
 
@@ -38,3 +38,5 @@ We know what became of Eurydice, as Valentina did not.
 
 * <span meta="58.9@2026-12-23T17:41:07.901Z"></span> I have lost nothing instead of I have lost nothing that mattered instead of I have lost nothing that I wanted to matter-
 Instead of I have lost everything but I will spackle it over with hounds and heartsease, with rue and savory, with runes and sorcery, with chirigami paper speckled and discolored by its own impurities.
+
+* <span meta="64.3@2026-12-25T01:13:13.580Z"></span> A sliver of Valentina's shadow fell off, harvested as though by the fingers of someone trained on saffron stigmas, cosmetic microsurgery, monomo-lecular scrimshaw. It embedded itself within the faceted calcite block to the left of the left door, its birefringence revealing the twinned images of curse tablets and guqin tablature. She'd rehearsed this maneuver based on Aurelia's intelligence, source unexplained, carried it out without conscious thought, a necessity of OPSEC that would cause trouble later.
