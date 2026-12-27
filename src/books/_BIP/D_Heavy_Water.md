@@ -16,8 +16,8 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '55.2'
-latest_progress: '2026-12-27T04:16:57.245Z'
+pct_progress: '69.7'
+latest_progress: '2026-12-27T23:30:21.683Z'
 ---
 Stephenson loves his archaic vocabulary: "anent", "craic", "cynosure".....
 
@@ -36,3 +36,9 @@ For weeks he had been swimming in atramental night, unable to write about it bec
 * <span meta="38.4@2026-12-25T14:08:49.769Z"></span>Owen got there only after the last chair had been taken, so contented himself with sipping a glass of soda water while strolling up and down the shady side of the street. He couldn't follow what was being said on the radio, but "Franco" and "Africa" kept jutting out of the noise like rocks from surf.
 
 * <span meta="55.2@2026-12-27T04:16:57.245Z"></span> Then Veronika reappeared from wherever shed been polishing off her morning coffee. She walked up behind Migel and shot him in the head. He slumped over face down on a map of Spain. Giralt showed not the least surprise, though he did stand up and move fastidiously away as the blood began to stream across the table. Heads popped out of windows. Two of the radiomen up top leaned over the parapet. Giralt anc Veronika, in unison, pointed up toward an imaginary sniper on the slopes of Montjuic.
+
+* <span meta="69.7@2026-12-27T23:30:21.683Z"></span> "Yes," Lek said. "Light substances in general. With a lot of hydrogen."
+"What is the best moderator?" Aurora asked.
+"D."
+"D?" Owen asked. He was trying to call up the periodic table in his head, but he couldn't remember an element with that symbol.
+"Deuterium. An isotope of hydrogen. Difficult to work with, actually, as a gas. And so what these people are really after right now is D,O. Heavy water."
