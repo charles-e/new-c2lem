@@ -16,8 +16,8 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '38.4'
-latest_progress: '2026-12-25T14:08:49.769Z'
+pct_progress: '55.2'
+latest_progress: '2026-12-27T04:16:57.245Z'
 ---
 Stephenson loves his archaic vocabulary: "anent", "craic", "cynosure".....
 
@@ -34,3 +34,5 @@ of trouble.
 For weeks he had been swimming in atramental night, unable to write about it because of too much, not too
 
 * <span meta="38.4@2026-12-25T14:08:49.769Z"></span>Owen got there only after the last chair had been taken, so contented himself with sipping a glass of soda water while strolling up and down the shady side of the street. He couldn't follow what was being said on the radio, but "Franco" and "Africa" kept jutting out of the noise like rocks from surf.
+
+* <span meta="55.2@2026-12-27T04:16:57.245Z"></span> Then Veronika reappeared from wherever shed been polishing off her morning coffee. She walked up behind Migel and shot him in the head. He slumped over face down on a map of Spain. Giralt showed not the least surprise, though he did stand up and move fastidiously away as the blood began to stream across the table. Heads popped out of windows. Two of the radiomen up top leaned over the parapet. Giralt anc Veronika, in unison, pointed up toward an imaginar sniper on the slopes of Montjuic
