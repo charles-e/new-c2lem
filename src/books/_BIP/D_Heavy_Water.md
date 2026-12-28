@@ -16,8 +16,8 @@ tags:
 img_url: /images/books/D_Heavy_Water.jpg
 permalink: /books/BIP_/Heavy_Water/
 layout: book.njk
-pct_progress: '69.7'
-latest_progress: '2026-12-27T23:30:21.683Z'
+pct_progress: '92.3'
+latest_progress: '2026-12-28T18:09:38.051Z'
 ---
 Stephenson loves his archaic vocabulary: "anent", "craic", "cynosure".....
 
@@ -42,3 +42,7 @@ For weeks he had been swimming in atramental night, unable to write about it bec
 "D."
 "D?" Owen asked. He was trying to call up the periodic table in his head, but he couldn't remember an element with that symbol.
 "Deuterium. An isotope of hydrogen. Difficult to work with, actually, as a gas. And so what these people are really after right now is D,O. Heavy water."
+
+* <span meta="92.3@2026-12-28T18:09:38.051Z"></span> From having visited the place a few times, Owen knew it as a kind of echt French environment. Paris with the less perfect bits edited out, older and fairer than Paris itself. It had been economically supercharged over the millennia by that most powerful of all economic forces, the English thirst for red wine. Its bourgeoisie had for centuries been lavishing the same attention on its gardens and buildings as they did on the cultivation of their children. It was a sort of Hollywood back-lot, Metro-Goldwyn-Mayer rendition of France.
+As such, almost the perfect embodiment of everything that now was in play. Hitler was holding a knife to the throat of all this beauty, asking them how much of it they were willing to see blown up.
+uld
