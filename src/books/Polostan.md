@@ -5,6 +5,7 @@ tags:
   - scifi
   - historical
 date_read: 2024-11-05T00:00:00.000Z
+series: Bomb Light #1
 published: 2024
 pages: 320
 img_url: /images/books/Polostan.jpg
