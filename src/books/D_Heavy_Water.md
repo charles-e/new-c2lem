@@ -26,8 +26,13 @@ This picks up right where Polostan left off at the point where Aurora the commun
 
 In this series Stephenson is to tracking the history of science and the accompanying espionage that leads up to the creation of Atomic Bomb and his protagonists Owen and Aurora while, adventurous, they are not "heroes" instead they
 have careers that place them near the important events the author wants to illuminate.  Which, let's also point out, Stephenson is trying to highlight episodes in history that an American audience will be, on average, ignorant of, for example, the horror of the Spanish Civil War.  This is in keeping with much of Stephenson's corpus: his books frequently take famously long yet clever, entertaining digressions into explaining science, technology and/or economics.  This book has fewer of those sorts of digressions and I think needs more of them because as interesting as the places and people are in the story it just got tedious for me: mainly I was reading for the sake of completing the book.    
+<blockquote>
+Shall I compare thee to a spring's day? Owen wondered, but then thought better of it. This was more like a winter's day in Scotland. Better than one in Russia, but to introduce spring to the discourse was to invoke many staples of vernal poesy that were inapposite here: thawing, sprouting, twittering, chlorophyll, coming back from the dead. Still the sunlight did him a world of good.
+For weeks he had been swimming in atramental night, unable to write about it because of too much, not too
+</blockquote>
 
-Stephenson loves his archaic vocabulary: "anent", "craic", "cynosure", etc. and I enjoy the exposure to expand my brain.   Otherwise, the prose is readable but not amazing.
+Stephenson loves his archaic vocabulary: "atramental", "anent", "craic", "cynosure", etc. and I enjoy the exposure to expand my brain.   Otherwise, the prose is readable but not amazing.
+
 
 <!--
 * <span meta="3.2@2026-12-20T06:03:52.651Z"></span> "Readership" was invested with the dignity of
