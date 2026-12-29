@@ -13,8 +13,8 @@ tags:
 img_url: /images/books/Code_and_Codex.jpg
 permalink: /books/BIP_/Code_and_Codex/
 layout: book.njk
-pct_progress: '64.3'
-latest_progress: '2026-12-25T01:13:13.580Z'
+pct_progress: '72.5'
+latest_progress: '2026-12-29T04:42:51.458Z'
 ---
 replace me
 
@@ -40,3 +40,6 @@ We know what became of Eurydice, as Valentina did not.
 Instead of I have lost everything but I will spackle it over with hounds and heartsease, with rue and savory, with runes and sorcery, with chirigami paper speckled and discolored by its own impurities.
 
 * <span meta="64.3@2026-12-25T01:13:13.580Z"></span> A sliver of Valentina's shadow fell off, harvested as though by the fingers of someone trained on saffron stigmas, cosmetic microsurgery, monomo-lecular scrimshaw. It embedded itself within the faceted calcite block to the left of the left door, its birefringence revealing the twinned images of curse tablets and guqin tablature. She'd rehearsed this maneuver based on Aurelia's intelligence, source unexplained, carried it out without conscious thought, a necessity of OPSEC that would cause trouble later.
+
+* <span meta="72.5@2026-12-29T04:42:51.458Z"></span> Valentina passed out of the bedroom, closing the door quietly behind her. The blade whispered to her, chopping up syllables and rearranging them, drawing vowels toward strange attractors, replacing sememes with bit-crushed rebuses. The greatest danger came not from the opponent,
+but one's own blade.
