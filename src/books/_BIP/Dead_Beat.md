@@ -11,7 +11,9 @@ tags:
 img_url: /images/books/Dead_Beat.jpg
 permalink: /books/BIP_/Dead_Beat/
 layout: book.njk
-pct_progress: '0.0'
-latest_progress: '2026-12-02T00:00:00.000Z'
+pct_progress: '30.6'
+latest_progress: '2026-12-30T16:59:43.593Z'
 ---
 replace me
+
+* <span meta="30.6@2026-12-30T16:59:43.593Z"></span> Tripp raised his hand. "I can help." His Lips were stained red like a kid sucking on a cherry Popsicle. "I still have my key."
