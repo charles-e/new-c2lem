@@ -22,7 +22,9 @@ date_posted: '2026-12-30T03:34:09.529Z'
 Every child in the Censorate grew up with horror stories of lacunae the way households of generations past might have told wayward individuals they'd be snatched by the Sidhe, seduced and sucked dry by a huli jing, or fed to underemployed grues. Every child, and most adults, believed that unchecked lacunae gnawed at the poorly hemmed edges of reality, endangering even the wealthy and well-behaved with dissociative fugue, chromatic aberration, unexplained new cases of astigmatism. Vigilance, said the teachers and tutors, said the neighborhood touts, was necessary to ensure that lacunae would not chew citizens hollow from the inside, like epicurean parasite worms.
 </blockquote>
 
-Sooo muuuuuch word play!  Sooo much vocabulary!!! An obviously broad education in evidence. Whimsicality amuck.  I want to try to match Mr. Lee's prose and know in my cold uncreative heart that won't happen.
+Sooo muuuuuch word play!  Sooo much vocabulary!!! An obviously broad education in evidence. Poetic, pretty, clever whimsicality amuck!  I want to try to match Mr. Lee's prose and know in my cold uncreative heart that won't happen.
+
+Alas, I found the plot difficult to follow in anything other than the most vague way ie I know that the good guys won -- but I have no idea why.  In places the poetic imagery, all the flashbacks, changes in POV and yes challenging vocabulary made this book work and I guess I am just too lazy or maybe the prose was tedious.  Hard to say - in this case I'd say tie goes to the author.   
 
 <!-- 
 * <span meta="6.6@2026-12-11T01:36:57.705Z"></span> The cat showed no sign of being impressed by any of this. Instead, it batted at a stray lock of Valentina's hair. Its claws were fully extended.
