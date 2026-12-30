@@ -24,7 +24,7 @@ Every child in the Censorate grew up with horror stories of lacunae the way hous
 
 Sooo muuuuuch word play!  Sooo much vocabulary!!! An obviously broad education in evidence. Poetic, pretty, clever whimsicality amuck!  I want to try to match Mr. Lee's prose and know in my cold uncreative heart that won't happen.
 
-Alas, I found the plot difficult to follow in anything other than the most vague way ie I know that the good guys won -- but I have no idea why.  In places the poetic imagery, all the flashbacks, changes in POV and yes challenging vocabulary made this book work and I guess I am just too lazy or maybe the prose was tedious.  Hard to say - in this case I'd say tie goes to the author.   
+Alas, I found the plot difficult to follow in anything other than the most vague way ie I know that the good guys won -- but I have no idea why.  But the story is about some sort of galactic empire built upon language apparently both figuratively and literally -- they fly around in codexes, that is, books (a bound book - as opposed to a scroll, for example - is a codex).  In places the poetic imagery, all the flashbacks, changes in POV and yes challenging vocabulary made this book difficult to comprehend and I guess I am just too lazy or maybe the prose was tedious.  Hard to say - in this case I'd say tie goes to the author.   
 
 <!-- 
 * <span meta="6.6@2026-12-11T01:36:57.705Z"></span> The cat showed no sign of being impressed by any of this. Instead, it batted at a stray lock of Valentina's hair. Its claws were fully extended.
