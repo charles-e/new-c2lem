@@ -12,8 +12,8 @@ tags:
 img_url: /images/books/Last_Dog_on_Earth.jpg
 permalink: /books/BIP_/Last_Dog_on_Earth/
 layout: book.njk
-pct_progress: '50.0'
-latest_progress: '2026-12-30T01:50:20.382Z'
+pct_progress: '53.8'
+latest_progress: '2026-12-30T17:42:04.508Z'
 recommendation_src: Cybil Solyn
 ---
 replace me
@@ -22,3 +22,5 @@ replace me
 * <span meta="42.3@2026-12-26T17:08:01.603Z"></span> They have met mira and her mom and fixed the generator.
 
 * <span meta="50.0@2026-12-30T01:50:20.382Z"></span> found collective 19 (9?) but its in trouble.
+
+* <span meta="53.8@2026-12-30T17:42:04.508Z"></span> lineker lost
